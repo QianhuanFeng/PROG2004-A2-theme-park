@@ -1,0 +1,8 @@
+bin/
+*.class
+*.zip
+park-backup.txt
+park-corrupt.txt
+park-missing.txt
+console-backup.txt
+.vscode/
